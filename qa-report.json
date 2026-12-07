@@ -1,0 +1,758 @@
+{
+  "pass": true,
+  "generatedAt": "2026-12-07T08:24:13.561Z",
+  "elapsedSeconds": 10.799,
+  "browser": "158.0.8127.108",
+  "viewport": {
+    "width": 1440,
+    "height": 810
+  },
+  "gpu": {
+    "vendor": "Google Inc. (Apple)",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "externalRequests": [],
+  "errors": [],
+  "warnings": [],
+  "documentRequests": [
+    "file:///dist-wall/index.html"
+  ],
+  "build": {
+    "path": "dist-wall/index.html",
+    "bytes": 633222,
+    "inlineScripts": 1,
+    "externalScripts": false
+  },
+  "checks": [
+    {
+      "mood": 0,
+      "view": 0,
+      "screenshot": "overview.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 0,
+        "view": 0,
+        "moodName": "朝霞金海",
+        "viewName": "九霄天宫全景",
+        "ceremony": 0,
+        "camera": [
+          152.00000000000003,
+          108.00000000000003,
+          181.00000000000003
+        ],
+        "target": [
+          0,
+          20,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 720,
+          "triangles": 1825513,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 0,
+      "view": 1,
+      "screenshot": "mood-0-view-1.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 0,
+        "view": 1,
+        "moodName": "朝霞金海",
+        "viewName": "南天玉桥仰望",
+        "ceremony": 0,
+        "camera": [
+          15.069561979828194,
+          33.57893642504861,
+          103.4776589281536
+        ],
+        "target": [
+          0,
+          27,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 607,
+          "triangles": 1823761,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 0,
+      "view": 2,
+      "screenshot": "mood-0-view-2.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 0,
+        "view": 2,
+        "moodName": "朝霞金海",
+        "viewName": "飞檐星环近景",
+        "ceremony": 0,
+        "camera": [
+          46,
+          42.99999999999999,
+          49
+        ],
+        "target": [
+          0,
+          30,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 463,
+          "triangles": 1820475,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 0,
+      "view": 3,
+      "screenshot": "mood-0-view-3.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 0,
+        "view": 3,
+        "moodName": "朝霞金海",
+        "viewName": "云巅星阵俯瞰",
+        "ceremony": 0,
+        "camera": [
+          64.99999999999999,
+          169,
+          85
+        ],
+        "target": [
+          0,
+          15,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 688,
+          "triangles": 1824985,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 1,
+      "view": 0,
+      "screenshot": "mood-1-view-0.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 1,
+        "view": 0,
+        "moodName": "星汉灯夜",
+        "viewName": "九霄天宫全景",
+        "ceremony": 0,
+        "camera": [
+          152.00000000000003,
+          108.00000000000003,
+          181.00000000000003
+        ],
+        "target": [
+          0,
+          20,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 720,
+          "triangles": 1825513,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 1,
+      "view": 1,
+      "screenshot": "mood-1-view-1.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 1,
+        "view": 1,
+        "moodName": "星汉灯夜",
+        "viewName": "南天玉桥仰望",
+        "ceremony": 0,
+        "camera": [
+          15.069561979828194,
+          33.57893642504861,
+          103.4776589281536
+        ],
+        "target": [
+          0,
+          27,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 607,
+          "triangles": 1823761,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 1,
+      "view": 2,
+      "screenshot": "mood-1-view-2.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 1,
+        "view": 2,
+        "moodName": "星汉灯夜",
+        "viewName": "飞檐星环近景",
+        "ceremony": 0,
+        "camera": [
+          46,
+          42.99999999999999,
+          49
+        ],
+        "target": [
+          0,
+          30,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 463,
+          "triangles": 1820475,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 1,
+      "view": 3,
+      "screenshot": "mood-1-view-3.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 1,
+        "view": 3,
+        "moodName": "星汉灯夜",
+        "viewName": "云巅星阵俯瞰",
+        "ceremony": 0,
+        "camera": [
+          64.99999999999999,
+          169,
+          85
+        ],
+        "target": [
+          0,
+          15,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 688,
+          "triangles": 1824985,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 2,
+      "view": 0,
+      "screenshot": "mood-2-view-0.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 2,
+        "view": 0,
+        "moodName": "青墨仙雾",
+        "viewName": "九霄天宫全景",
+        "ceremony": 0,
+        "camera": [
+          152.00000000000003,
+          108.00000000000003,
+          181.00000000000003
+        ],
+        "target": [
+          0,
+          20,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 720,
+          "triangles": 1825513,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 2,
+      "view": 1,
+      "screenshot": "mood-2-view-1.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 2,
+        "view": 1,
+        "moodName": "青墨仙雾",
+        "viewName": "南天玉桥仰望",
+        "ceremony": 0,
+        "camera": [
+          15.069561979828194,
+          33.57893642504861,
+          103.4776589281536
+        ],
+        "target": [
+          0,
+          27,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 607,
+          "triangles": 1823761,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 2,
+      "view": 2,
+      "screenshot": "mood-2-view-2.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 2,
+        "view": 2,
+        "moodName": "青墨仙雾",
+        "viewName": "飞檐星环近景",
+        "ceremony": 0,
+        "camera": [
+          46,
+          42.99999999999999,
+          49
+        ],
+        "target": [
+          0,
+          30,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 463,
+          "triangles": 1820475,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    },
+    {
+      "mood": 2,
+      "view": 3,
+      "screenshot": "mood-2-view-3.jpg",
+      "metrics": {
+        "ready": true,
+        "time": 24,
+        "mood": 2,
+        "view": 3,
+        "moodName": "青墨仙雾",
+        "viewName": "云巅星阵俯瞰",
+        "ceremony": 0,
+        "camera": [
+          64.99999999999999,
+          169,
+          85
+        ],
+        "target": [
+          0,
+          15,
+          0
+        ],
+        "architecture": {
+          "satellitePeaks": 6,
+          "pagodas": 2,
+          "pagodaStories": 9,
+          "roofTiers": 3,
+          "bridges": 7
+        },
+        "cranes": 26,
+        "lanterns": 360,
+        "armillaryRings": 3,
+        "ringRadii": [
+          80,
+          85.2,
+          90.4
+        ],
+        "ringClearance": 7,
+        "proceduralTextures": 32,
+        "render": {
+          "calls": 688,
+          "triangles": 1824985,
+          "width": 1440,
+          "height": 810,
+          "pixelRatio": 1,
+          "shadow": "PCFShadowMap",
+          "bloom": 0.9
+        },
+        "audio": {
+          "enabled": false,
+          "rms": 0,
+          "peak": 0
+        },
+        "offline": true
+      },
+      "pass": true
+    }
+  ],
+  "keyChecks": [
+    {
+      "key": "1",
+      "view": 0,
+      "pass": true
+    },
+    {
+      "key": "2",
+      "view": 1,
+      "pass": true
+    },
+    {
+      "key": "3",
+      "view": 2,
+      "pass": true
+    },
+    {
+      "key": "4",
+      "view": 3,
+      "pass": true
+    }
+  ],
+  "moodKey": 1,
+  "moodClick": 1,
+  "resonance": {
+    "strength": 1,
+    "screenshot": "resonance.jpg"
+  },
+  "audio": {
+    "enabled": true,
+    "rms": 0.13196808513751884,
+    "peak": 0.3554806113243103
+  },
+  "audioTarget": {
+    "rms": [
+      0.12,
+      0.15
+    ],
+    "peakMax": 0.82
+  },
+  "frameTiming": {
+    "medianMs": 16.600000023841858,
+    "p95Ms": 17.600000023841858,
+    "estimatedFps": 60.24096376890021
+  }
+}
